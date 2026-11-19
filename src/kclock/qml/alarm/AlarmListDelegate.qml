@@ -92,20 +92,37 @@ Delegates.RoundedItemDelegate {
                 id: subtitle
                 Layout.fillWidth: true
                 text: {
-                    let subtitleString = "";
-                    if (root.name.length > 0) {
-                        subtitleString = subtitleString + root.name + " - ";
-                    }
-
-                    subtitleString += UtilModel.repeatFormat(root.daysOfWeek);
-
-                    if (root.snoozedLength > 0) {
-                        subtitleString += "\n"
-                        subtitleString += i18np("Snoozed %1 minute", "Snoozed %1 minutes", root.snoozedLength);
-                    }
-                    return subtitleString;
+                    const repeat = UtilModel.repeatFormat(root.daysOfWeek);
+                    return root.name.length > 0 ? root.name + " - " + repeat : repeat;
                 }
+                elide: Text.ElideRight
+                maximumLineCount: 1
                 textFormat: Text.PlainText
+
+                HoverHandler {
+                    id: subtitleHoverHandler
+                }
+                TapHandler {
+                    id: subtitleTapHandler
+                }
+
+                ToolTip.visible: (Kirigami.Settings.tabletMode ? subtitleTapHandler.pressed : subtitleHoverHandler.hovered) && ToolTip.text !== ""
+                ToolTip.delay: Application.styleHints.mousePressAndHoldInterval
+                ToolTip.text: {
+                    if (!subtitle.truncated) {
+                        return "";
+                    }
+
+                    // The tooltip can interpret markup. Escape the alarm name so it displays literally.
+                    const escaped = subtitle.text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+                    return "<span>" + escaped.replace(/\r\n|\r|\n/g, "<br>") + "</span>";
+                }
+            }
+
+            Label {
+                Layout.fillWidth: true
+                visible: root.snoozedLength > 0
+                text: i18np("Snoozed %1 minute", "Snoozed %1 minutes", root.snoozedLength)
             }
         }
 
