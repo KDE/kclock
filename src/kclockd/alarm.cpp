@@ -310,6 +310,7 @@ void Alarm::ring()
 
     // send notification
     if (sendNotification) {
+        m_notification->setTitle(m_name.isEmpty() ? i18n("Alarm") : m_name);
         m_notification->setText(QLocale::system().toString(QTime::currentTime(), QLocale::ShortFormat));
         m_notification->sendEvent();
     }
