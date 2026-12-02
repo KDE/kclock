@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-20 00:49+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2026-11-19 17:02+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -27,7 +27,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "nemhirsl@gmail.com"
 
-#: alarm.cpp:75 alarm.h:51
+#: alarm.cpp:75 alarm.cpp:313 alarm.h:51
 #, kde-format
 msgid "Alarm"
 msgstr "Аларм"
