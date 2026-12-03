@@ -168,6 +168,7 @@ void Alarm::setHours(int hours)
 {
     if (hours != m_hours) {
         m_hours = hours;
+        setSnoozedLength(0); // a snooze belongs to the previous ring time
         Q_EMIT hoursChanged();
         Q_EMIT rescheduleRequested();
     }
@@ -182,6 +183,7 @@ void Alarm::setMinutes(int minutes)
 {
     if (minutes != m_minutes) {
         m_minutes = minutes;
+        setSnoozedLength(0); // a snooze belongs to the previous ring time
         Q_EMIT minutesChanged();
         Q_EMIT rescheduleRequested();
     }
@@ -196,6 +198,7 @@ void Alarm::setDaysOfWeek(int daysOfWeek)
 {
     if (daysOfWeek != m_daysOfWeek) {
         m_daysOfWeek = daysOfWeek;
+        setSnoozedLength(0); // a snooze belongs to the previous ring time
         Q_EMIT daysOfWeekChanged();
         Q_EMIT rescheduleRequested();
     }
@@ -284,6 +287,9 @@ void Alarm::ring()
 
     qDebug() << "Ringing alarm" << m_name << "and sending notification...";
 
+    // a snooze without a closed notification (e.g. from the lockscreen popup) does not reset this
+    m_justSnoozed = false;
+
     // save ring time, without the snooze. m_originalRingTime is not persisted,
     // so derive it if a snooze was loaded from storage
     if (m_snoozedLength == 0 || m_originalRingTime == 0) {
@@ -359,6 +365,11 @@ void Alarm::dismiss()
 
 void Alarm::snooze()
 {
+    // snoozing is relative to the ring time, so only a ringing alarm can be snoozed
+    if (!m_ringing) {
+        return;
+    }
+
     qDebug() << "Alarm snoozed (" << m_snoozeDuration << " minutes)";
     AlarmPlayer::instance().stop();
     Utilities::resumeMprisSources();
