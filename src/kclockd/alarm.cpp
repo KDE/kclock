@@ -284,8 +284,11 @@ void Alarm::ring()
 
     qDebug() << "Ringing alarm" << m_name << "and sending notification...";
 
-    // save ring time, without the snooze (it may have been loaded from storage)
-    m_originalRingTime = m_nextRingTime - m_snoozedLength;
+    // save ring time, without the snooze. m_originalRingTime is not persisted,
+    // so derive it if a snooze was loaded from storage
+    if (m_snoozedLength == 0 || m_originalRingTime == 0) {
+        m_originalRingTime = m_nextRingTime - m_snoozedLength;
+    }
 
     // reset snoozed length (if snooze happens, this will get set again)
     setSnoozedLength(0);
@@ -386,19 +389,23 @@ void Alarm::calculateNextRingTime()
 
     const QDateTime now = QDateTime::currentDateTime();
 
-    // start from yesterday, as a snoozed ring may have crossed midnight
-    QDate day = now.date().addDays(-1);
-    QDateTime ringTime;
-    while (true) {
+    // start from yesterday, as a snoozed ring may have crossed midnight,
+    // and look up to a week ahead, so that a day of week is always found if one is set
+    QDate yesterday = now.date().addDays(-1);
+    for (int i = 0; i <= 8; ++i) {
+        QDate day = yesterday.addDays(i);
+
         // the day the alarm belongs to must be selected, not the day the snooze ends on
         const bool dayAccepted = m_daysOfWeek == 0 || (m_daysOfWeek & (1 << (day.dayOfWeek() - 1)));
-        ringTime = QDateTime(day, alarmTime).addSecs(m_snoozedLength);
+        const QDateTime ringTime = QDateTime(day, alarmTime).addSecs(m_snoozedLength);
         if (dayAccepted && ringTime >= now) {
-            break;
+            setNextRingTime(ringTime.toSecsSinceEpoch());
+            return;
         }
-        day = day.addDays(1);
     }
-    setNextRingTime(ringTime.toSecsSinceEpoch());
+
+    // no valid day of week is set
+    setNextRingTime(0);
 }
 
 void Alarm::setNextRingTime(quint64 nextRingTime)
