@@ -284,10 +284,8 @@ void Alarm::ring()
 
     qDebug() << "Ringing alarm" << m_name << "and sending notification...";
 
-    // save ring time
-    if (m_snoozedLength == 0) {
-        m_originalRingTime = m_nextRingTime;
-    }
+    // save ring time, without the snooze (it may have been loaded from storage)
+    m_originalRingTime = m_nextRingTime - m_snoozedLength;
 
     // reset snoozed length (if snooze happens, this will get set again)
     setSnoozedLength(0);
@@ -380,28 +378,27 @@ void Alarm::calculateNextRingTime()
         return;
     }
 
-    // get the time that the alarm will ring on the day
-    QTime alarmTime = QTime(m_hours, m_minutes, 0).addSecs(m_snoozedLength);
-    QDateTime date = QDateTime::currentDateTime();
-
-    if (this->m_daysOfWeek == 0) { // alarm does not repeat (no days of the week are specified)
-        // either the alarm occurs today or tomorrow
-        bool alarmOccursToday = alarmTime >= date.time();
-        setNextRingTime(QDateTime(date.date().addDays(alarmOccursToday ? 0 : 1), alarmTime).toSecsSinceEpoch());
-
-    } else { // repeat alarm
-        bool first = true;
-
-        // keeping looping forward a single day until the day of week is accepted
-        while (((this->m_daysOfWeek & (1 << (date.date().dayOfWeek() - 1))) == 0) // check day
-               || (first && (alarmTime < date.time()))) // check time if the current day is accepted (keep looping forward if alarmTime has passed)
-        {
-            date = date.addDays(1); // go forward a day
-            first = false;
-        }
-
-        setNextRingTime(QDateTime(date.date(), alarmTime).toSecsSinceEpoch());
+    const QTime alarmTime(m_hours, m_minutes);
+    if (!alarmTime.isValid()) {
+        setNextRingTime(0);
+        return;
     }
+
+    const QDateTime now = QDateTime::currentDateTime();
+
+    // start from yesterday, as a snoozed ring may have crossed midnight
+    QDate day = now.date().addDays(-1);
+    QDateTime ringTime;
+    while (true) {
+        // the day the alarm belongs to must be selected, not the day the snooze ends on
+        const bool dayAccepted = m_daysOfWeek == 0 || (m_daysOfWeek & (1 << (day.dayOfWeek() - 1)));
+        ringTime = QDateTime(day, alarmTime).addSecs(m_snoozedLength);
+        if (dayAccepted && ringTime >= now) {
+            break;
+        }
+        day = day.addDays(1);
+    }
+    setNextRingTime(ringTime.toSecsSinceEpoch());
 }
 
 void Alarm::setNextRingTime(quint64 nextRingTime)
