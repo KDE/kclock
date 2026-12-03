@@ -1,0 +1,58 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kclock package.
+#
+# SPDX-FileCopyrightText: 2026 Emir SARI <emir_sari@icloud.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kclock\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 07:19+0000\n"
+"PO-Revision-Date: 2026-12-02 19:06+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.08.2\n"
+
+#: package/contents/config/config.qml:11
+#, kde-format
+msgid "General"
+msgstr "Genel"
+
+#: package/contents/ui/configGeneral.qml:21
+#, kde-format
+msgid "Use 12 hour time"
+msgstr "12 saatlik biçimi kullan"
+
+#: package/contents/ui/configGeneral.qml:25
+#, kde-format
+msgid "Show date"
+msgstr "Tarihi göster"
+
+#: package/contents/ui/configGeneral.qml:29
+#, kde-format
+msgid "Show alarms"
+msgstr "Alarmları göster"
+
+#: package/contents/ui/configGeneral.qml:33
+#, kde-format
+msgid "Text alignment:"
+msgstr "Metin hizalaması:"
+
+#: package/contents/ui/configGeneral.qml:37
+#, kde-format
+msgid "Left"
+msgstr "Sol"
+
+#: package/contents/ui/configGeneral.qml:41
+#, kde-format
+msgid "Center"
+msgstr "Orta"
+
+#: package/contents/ui/configGeneral.qml:45
+#, kde-format
+msgid "Right"
+msgstr "Sağ"
