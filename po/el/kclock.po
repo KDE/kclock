@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:52+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2021-06-12 21:25+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -201,7 +201,7 @@ msgstr "Έγινε"
 msgid "Cancel"
 msgstr "Ακύρωση"
 
-#: qml/alarm/AlarmListDelegate.qml:104
+#: qml/alarm/AlarmListDelegate.qml:125
 #, fuzzy, kde-format
 #| msgid "Snoozed %1 minutes"
 msgid "Snoozed %1 minute"
@@ -209,7 +209,7 @@ msgid_plural "Snoozed %1 minutes"
 msgstr[0] "Αναβλήθηκε %1 λεπτό"
 msgstr[1] "Αναβλήθηκε %1 λεπτά"
 
-#: qml/alarm/AlarmListDelegate.qml:125 qml/alarm/AlarmListPage.qml:140
+#: qml/alarm/AlarmListDelegate.qml:142 qml/alarm/AlarmListPage.qml:140
 #: qml/time/TimePageDelegate.qml:68
 #, kde-format
 msgctxt "@action:button"

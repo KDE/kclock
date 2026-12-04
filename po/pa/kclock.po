@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:52+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2024-01-03 14:19-0600\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -197,14 +197,14 @@ msgstr "ਮੁਕੰਮਲ"
 msgid "Cancel"
 msgstr "ਰੱਦ ਕਰੋ"
 
-#: qml/alarm/AlarmListDelegate.qml:104
+#: qml/alarm/AlarmListDelegate.qml:125
 #, kde-format
 msgid "Snoozed %1 minute"
 msgid_plural "Snoozed %1 minutes"
 msgstr[0] "%1 ਮਿੰਟ ਲਈ ਟਾਲੋ"
 msgstr[1] "%1 ਮਿੰਟਾਂ ਲਈ ਟਾਲੋ"
 
-#: qml/alarm/AlarmListDelegate.qml:125 qml/alarm/AlarmListPage.qml:140
+#: qml/alarm/AlarmListDelegate.qml:142 qml/alarm/AlarmListPage.qml:140
 #: qml/time/TimePageDelegate.qml:68
 #, kde-format
 msgctxt "@action:button"

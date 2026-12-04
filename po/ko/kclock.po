@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:52+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2026-10-05 20:14+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -191,13 +191,13 @@ msgstr "완료"
 msgid "Cancel"
 msgstr "취소"
 
-#: qml/alarm/AlarmListDelegate.qml:104
+#: qml/alarm/AlarmListDelegate.qml:125
 #, kde-format
 msgid "Snoozed %1 minute"
 msgid_plural "Snoozed %1 minutes"
 msgstr[0] "%1분 지연됨"
 
-#: qml/alarm/AlarmListDelegate.qml:125 qml/alarm/AlarmListPage.qml:140
+#: qml/alarm/AlarmListDelegate.qml:142 qml/alarm/AlarmListPage.qml:140
 #: qml/time/TimePageDelegate.qml:68
 #, kde-format
 msgctxt "@action:button"

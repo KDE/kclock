@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:52+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2026-01-10 22:36+0000\n"
 "Last-Translator: Charlotte <altronic25@protonmail.com>\n"
 "Language-Team: Irish\n"
@@ -200,7 +200,7 @@ msgstr "Críochnaithe"
 msgid "Cancel"
 msgstr "Cealaigh"
 
-#: qml/alarm/AlarmListDelegate.qml:104
+#: qml/alarm/AlarmListDelegate.qml:125
 #, kde-format
 msgid "Snoozed %1 minute"
 msgid_plural "Snoozed %1 minutes"
@@ -210,7 +210,7 @@ msgstr[2] "Déan suan ar feadh %1 nóiméad"
 msgstr[3] "Déan suan ar feadh %1 nóiméad"
 msgstr[4] "Déan suan ar feadh %1 nóiméad"
 
-#: qml/alarm/AlarmListDelegate.qml:125 qml/alarm/AlarmListPage.qml:140
+#: qml/alarm/AlarmListDelegate.qml:142 qml/alarm/AlarmListPage.qml:140
 #: qml/time/TimePageDelegate.qml:68
 #, kde-format
 msgctxt "@action:button"
