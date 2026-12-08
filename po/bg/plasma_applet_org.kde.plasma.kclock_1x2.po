@@ -1,0 +1,58 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kclock package.
+#
+# SPDX-FileCopyrightText: 2026 Mincho Kondarev <mkondarev@yahoo.de>
+msgid ""
+msgstr ""
+"Project-Id-Version: kclock\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 07:19+0000\n"
+"PO-Revision-Date: 2026-12-06 14:22+0100\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
+"Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: package/contents/config/config.qml:11
+#, kde-format
+msgid "General"
+msgstr "Общи"
+
+#: package/contents/ui/configGeneral.qml:21
+#, kde-format
+msgid "Use 12 hour time"
+msgstr "12 часов формат"
+
+#: package/contents/ui/configGeneral.qml:25
+#, kde-format
+msgid "Show date"
+msgstr "Показване на дата"
+
+#: package/contents/ui/configGeneral.qml:29
+#, kde-format
+msgid "Show alarms"
+msgstr "Показване на аларми"
+
+#: package/contents/ui/configGeneral.qml:33
+#, kde-format
+msgid "Text alignment:"
+msgstr "Подравняване:"
+
+#: package/contents/ui/configGeneral.qml:37
+#, kde-format
+msgid "Left"
+msgstr "Вляво"
+
+#: package/contents/ui/configGeneral.qml:41
+#, kde-format
+msgid "Center"
+msgstr "Центрирано"
+
+#: package/contents/ui/configGeneral.qml:45
+#, kde-format
+msgid "Right"
+msgstr "Вдясно"
