@@ -1,0 +1,60 @@
+# Czech translations for kclock package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kclock package.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kclock\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 07:19+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: package/contents/config/config.qml:11
+#, kde-format
+msgid "General"
+msgstr "Obecné"
+
+#: package/contents/ui/configGeneral.qml:21
+#, kde-format
+msgid "Use 12 hour time"
+msgstr "Použít 12 hodinový čas"
+
+#: package/contents/ui/configGeneral.qml:25
+#, kde-format
+msgid "Show date"
+msgstr "Zobrazit datum"
+
+#: package/contents/ui/configGeneral.qml:29
+#, kde-format
+msgid "Show alarms"
+msgstr "Zobrazit upomínky"
+
+#: package/contents/ui/configGeneral.qml:33
+#, kde-format
+msgid "Text alignment:"
+msgstr "Zarovnání textu:"
+
+#: package/contents/ui/configGeneral.qml:37
+#, kde-format
+msgid "Left"
+msgstr "Vlevo"
+
+#: package/contents/ui/configGeneral.qml:41
+#, kde-format
+msgid "Center"
+msgstr "Na střed"
+
+#: package/contents/ui/configGeneral.qml:45
+#, kde-format
+msgid "Right"
+msgstr "Vpravo"
