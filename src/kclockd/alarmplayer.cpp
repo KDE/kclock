@@ -7,9 +7,11 @@
 
 #include "alarmplayer.h"
 
+#include <QAudioDevice>
 #include <QDateTime>
 #include <QFile>
 #include <QFileInfo>
+#include <QMediaDevices>
 #include <QStandardPaths>
 
 #include <KConfigGroup>
@@ -38,6 +40,12 @@ void AlarmPlayer::play()
     if (m_player->playbackState() == QMediaPlayer::PlayingState) {
         return;
     }
+
+    // QAudioOutput keeps the device that was the default when it was
+    // constructed. The default can change while the daemon sits idle, for
+    // example when Bluetooth headphones connect, so re-resolve it for every
+    // ring instead of ringing on a device that may no longer be in use.
+    m_audio->setDevice(QMediaDevices::defaultAudioOutput());
 
     m_player->play();
 }
