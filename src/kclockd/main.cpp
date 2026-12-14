@@ -25,6 +25,7 @@
 
 #include <QApplication>
 #include <QCommandLineParser>
+#include <QDBusConnection>
 
 QCommandLineParser *createParser()
 {
@@ -65,6 +66,15 @@ int main(int argc, char *argv[])
 
     // only allow one instance
     KDBusService service(KDBusService::Unique);
+
+    // kclockd is only reachable over D-Bus, so there is no point in outliving the bus
+    // (for example a dbus-run-session based nested session that has ended)
+    QDBusConnection::sessionBus().connect(QString(),
+                                          QStringLiteral("/org/freedesktop/DBus/Local"),
+                                          QStringLiteral("org.freedesktop.DBus.Local"),
+                                          QStringLiteral("Disconnected"),
+                                          &app,
+                                          SLOT(quit()));
 
     qDebug() << "Starting kclockd" << KCLOCK_VERSION_STRING;
 
