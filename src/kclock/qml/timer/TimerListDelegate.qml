@@ -65,26 +65,91 @@ Kirigami.AbstractCard {
     }
     
     // timer card contents
-    contentItem: Item {
-        implicitWidth: delegateLayout.implicitWidth
-        implicitHeight: delegateLayout.implicitHeight
-        
-        Column {
-            id: delegateLayout
-            anchors {
-                left: parent.left
-                top: parent.top
-                right: parent.right
+    contentItem: ColumnLayout {
+        id: delegateLayout
+
+        spacing: Kirigami.Units.largeSpacing
+
+        RowLayout {
+            Layout.fillWidth: true
+
+            spacing: Kirigami.Units.largeSpacing
+
+            Kirigami.Icon {
+                Layout.preferredWidth: Kirigami.Units.iconSizes.smallMedium
+                Layout.preferredHeight: Kirigami.Units.iconSizes.smallMedium
+                source: "media-repeat-all"
+                visible: root.timer.looping
+                Accessible.name: i18n("Loop Timer")
+
+                HoverHandler {
+                    id: loopingHoverHandler
+                }
+                TapHandler {
+                    id: loopingTapHandler
+                }
+
+                ToolTip.visible: (Kirigami.Settings.tabletMode ? loopingTapHandler.pressed : loopingHoverHandler.hovered)
+                ToolTip.delay: Kirigami.Units.toolTipDelay
+                ToolTip.text: Accessible.name
             }
-            spacing: Kirigami.Units.smallSpacing
-            
+
+            Kirigami.Heading {
+                id: label
+                level: 2
+                Layout.fillWidth: true
+                text: root.label || i18n("New timer")
+                elide: Text.ElideRight
+                textFormat: Text.PlainText
+
+                HoverHandler {
+                    id: labelHoverHandler
+                }
+                TapHandler {
+                    id: labelTapHandler
+                }
+
+                ToolTip.visible: (Kirigami.Settings.tabletMode ? labelTapHandler.pressed : labelHoverHandler.hovered) && ToolTip.text !== ""
+                ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
+                ToolTip.text: label.truncated ? label.text : ""
+            }
+
+            Button {
+                icon.name: "edit-entry"
+                display: AbstractButton.IconOnly
+                text: i18nc("@info:tooltip", "Edit")
+                enabled: !root.timer.running
+                onClicked: root.editClicked()
+
+                ToolTip.visible: hovered && text.length > 0
+                ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
+                ToolTip.text: text
+            }
+
+            Button {
+                icon.name: "edit-delete-remove-symbolic"
+                display: AbstractButton.IconOnly
+                text: i18nc("@info:tooltip", "Delete")
+                onClicked: TimerModel.remove(root.timer)
+
+                ToolTip.visible: hovered && text.length > 0
+                ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
+                ToolTip.text: text
+            }
+        }
+
+        ColumnLayout {
+            Layout.fillWidth: true
+            spacing: 0
+
             ProgressBar {
-                anchors.left: parent.left
-                anchors.right: parent.right
                 property real progress: root.elapsed / root.length
+
+                Layout.fillWidth: true
+
                 value: 0
                 Component.onCompleted: value = progress
-                
+
                 onProgressChanged: {
                     progressTransition.to = progress;
                     progressTransition.restart();
@@ -95,131 +160,68 @@ Kirigami.AbstractCard {
                     easing.type: Easing.InOutQuad
                 }
             }
-            
+
             RowLayout {
-                anchors.left: parent.left
-                anchors.right: parent.right
-                Kirigami.Heading {
-                    level: 3
-                    Layout.alignment: Qt.AlignLeft
+                Layout.fillWidth: true
+
+                Label {
                     text: root.remainingPretty
                     color: root.running ? Kirigami.Theme.activeTextColor : Kirigami.Theme.disabledTextColor
                 }
-                Kirigami.Heading {
-                    level: 3
-                    Layout.alignment: Qt.AlignRight
+                Item {
+                    Layout.fillWidth: true
+                }
+                Label {
                     text: root.lengthPretty
                     color: root.running ? Kirigami.Theme.textColor : Kirigami.Theme.disabledTextColor
                 }
             }
-            
-            RowLayout {
-                anchors.left: parent.left
-                anchors.right: parent.right
+        }
 
-                Kirigami.Icon {
-                    Layout.preferredWidth: Kirigami.Units.iconSizes.small
-                    Layout.preferredHeight: Kirigami.Units.iconSizes.small
-                    source: "media-repeat-all"
-                    visible: root.timer.looping
-                    Accessible.name: i18n("Loop Timer")
+        RowLayout {
+            Layout.fillWidth: true
 
-                    HoverHandler {
-                        id: loopingHoverHandler
-                    }
-                    TapHandler {
-                        id: loopingTapHandler
-                    }
+            spacing: Kirigami.Units.smallSpacing
 
-                    ToolTip.visible: (Kirigami.Settings.tabletMode ? loopingTapHandler.pressed : loopingHoverHandler.hovered)
-                    ToolTip.delay: Kirigami.Units.toolTipDelay
-                    ToolTip.text: Accessible.name
-                }
-
-                Kirigami.Heading {
-                    id: label
-                    level: 4
-                    Layout.fillWidth: true
-                    text: root.label || i18n("New timer")
-                    elide: Text.ElideRight
-                    textFormat: Text.PlainText
-
-                    HoverHandler {
-                        id: labelHoverHandler
-                    }
-                    TapHandler {
-                        id: labelTapHandler
-                    }
-
-                    ToolTip.visible: (Kirigami.Settings.tabletMode ? labelTapHandler.pressed : labelHoverHandler.hovered) && ToolTip.text !== ""
-                    ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
-                    ToolTip.text: label.truncated ? label.text : ""
-                }
-                
-                Row {
-                    Layout.alignment: Qt.AlignRight
-                    ToolButton {
-                        icon.name: root.running ? "chronometer-pause" : "chronometer-start"
-                        display: AbstractButton.IconOnly
-                        text: root.running ? i18nc("@info:tooltip", "Pause") : i18nc("@info:tooltip", "Start")
-                        onClicked: root.timer.toggleRunning()
-                        
-                        ToolTip.visible: hovered && text.length > 0
-                        ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
-                        ToolTip.text: text
-                    }
-                    ToolButton {
-                        icon.name: "chronometer-reset"
-                        display: AbstractButton.IconOnly
-                        text: i18nc("@info:tooltip", "Reset")
-                        onClicked: root.timer.reset();
-                        
-                        ToolTip.visible: hovered && text.length > 0
-                        ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
-                        ToolTip.text: text
-                    }
-                    ToolButton {
-                        icon.name: "edit-entry"
-                        display: AbstractButton.IconOnly
-                        text: i18nc("@info:tooltip", "Edit")
-                        enabled: !root.timer.running
-                        onClicked: root.editClicked()
-
-                        ToolTip.visible: hovered && text.length > 0
-                        ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
-                        ToolTip.text: text
-                    }
-                    ToolButton {
-                        icon.name: "delete"
-                        display: AbstractButton.IconOnly
-                        text: i18nc("@info:tooltip", "Delete")
-                        onClicked: TimerModel.remove(root.timer)
-                        
-                        ToolTip.visible: hovered && text.length > 0
-                        ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
-                        ToolTip.text: text
-                    }
-                }
+            Button {
+                icon.name: root.running ? "chronometer-pause" : "chronometer-start"
+                display: AbstractButton.TextBesideIcon
+                text: root.running ? i18nc("@info:tooltip", "Pause") : i18nc("@info:tooltip", "Start")
+                onClicked: root.timer.toggleRunning()
             }
-            
-            RowLayout {
-                anchors.left: parent.left
-                anchors.right: parent.right
-                Layout.alignment: Qt.AlignLeft
-                Kirigami.Icon {
-                    source: "dialog-scripts"
-                    visible: root.commandTimeout.length > 0
-                    implicitWidth: Kirigami.Units.iconSizes.sizeForLabels * 1.5
-                    implicitHeight: Kirigami.Units.iconSizes.sizeForLabels * 1.5
-                    color: Kirigami.Theme.disabledTextColor
-                }
-                Label {
-                    visible: root.commandTimeout.length > 0
-                    font.family: "Monospace"
-                    Layout.fillWidth: true
-                    text: root.commandTimeout
-                    color: Kirigami.Theme.disabledTextColor
-                }
+            Item {
+                Layout.fillWidth: true
+            }
+            Button {
+                icon.name: "chronometer-reset"
+                display: AbstractButton.TextBesideIcon
+                text: i18nc("@info:tooltip", "Reset")
+                onClicked: root.timer.reset();
+
+                ToolTip.visible: hovered && text.length > 0
+                ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
+                ToolTip.text: text
+            }
+        }
+
+        RowLayout {
+            Layout.fillWidth: true
+
+            visible: visibleChildren.length > 0
+
+            Kirigami.Icon {
+                source: "dialog-scripts"
+                visible: root.commandTimeout.length > 0
+                implicitWidth: Kirigami.Units.iconSizes.sizeForLabels * 1.5
+                implicitHeight: Kirigami.Units.iconSizes.sizeForLabels * 1.5
+                color: Kirigami.Theme.disabledTextColor
+            }
+            Label {
+                visible: root.commandTimeout.length > 0
+                font.family: "Monospace"
+                Layout.fillWidth: true
+                text: root.commandTimeout
+                color: Kirigami.Theme.disabledTextColor
             }
         }
     }

@@ -63,8 +63,8 @@ Control {
             color: Kirigami.Theme.textColor
         }
 
-        ToolButton {
-            icon.name: "delete"
+        Button {
+            icon.name: "edit-delete-remove-symbolic"
             text: i18nc("@action:button", "Delete")
             onClicked: root.deleteRequested()
             visible: root.editMode
