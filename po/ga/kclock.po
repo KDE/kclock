@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-01-10 22:36+0000\n"
 "Last-Translator: Charlotte <altronic25@protonmail.com>\n"
 "Language-Team: Irish\n"
@@ -603,7 +603,7 @@ msgstr "Amárach"
 msgid "1 m"
 msgstr "1n"
 
-#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:143
+#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:101
 #: qml/timer/TimerPage.qml:24
 #, kde-format
 msgid "New timer"
@@ -664,7 +664,7 @@ msgstr "nóiméid"
 msgid "seconds"
 msgstr "soicindí"
 
-#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:125
+#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:83
 #: qml/timer/TimerPage.qml:69 qml/timer/TimerPage.qml:131
 #, kde-format
 msgid "Loop Timer"
@@ -734,35 +734,35 @@ msgctxt "@action:button"
 msgid "Done"
 msgstr "Críochnaithe"
 
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pause"
-msgstr "Sos"
-
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Start"
-msgstr "Tosaigh"
-
-#: qml/timer/TimerListDelegate.qml:174
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Reset"
-msgstr "Athshocraigh"
-
-#: qml/timer/TimerListDelegate.qml:184
+#: qml/timer/TimerListDelegate.qml:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit"
 msgstr "Eagar"
 
-#: qml/timer/TimerListDelegate.qml:195
+#: qml/timer/TimerListDelegate.qml:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete"
 msgstr "Scrios"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause"
+msgstr "Sos"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start"
+msgstr "Tosaigh"
+
+#: qml/timer/TimerListDelegate.qml:198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset"
+msgstr "Athshocraigh"
 
 #: qml/timer/TimerListPage.qml:27
 #, fuzzy, kde-format

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-10-12 12:02+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -604,7 +604,7 @@ msgstr "Morgen"
 msgid "1 m"
 msgstr "1 m"
 
-#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:143
+#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:101
 #: qml/timer/TimerPage.qml:24
 #, kde-format
 msgid "New timer"
@@ -665,7 +665,7 @@ msgstr "Minuten"
 msgid "seconds"
 msgstr "Sekunden"
 
-#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:125
+#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:83
 #: qml/timer/TimerPage.qml:69 qml/timer/TimerPage.qml:131
 #, kde-format
 msgid "Loop Timer"
@@ -735,35 +735,35 @@ msgctxt "@action:button"
 msgid "Done"
 msgstr "Fertig"
 
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pause"
-msgstr "Pause"
-
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Start"
-msgstr "Start"
-
-#: qml/timer/TimerListDelegate.qml:174
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Reset"
-msgstr "Zurücksetzen"
-
-#: qml/timer/TimerListDelegate.qml:184
+#: qml/timer/TimerListDelegate.qml:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit"
 msgstr "Bearbeiten"
 
-#: qml/timer/TimerListDelegate.qml:195
+#: qml/timer/TimerListDelegate.qml:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete"
 msgstr "Löschen"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause"
+msgstr "Pause"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start"
+msgstr "Start"
+
+#: qml/timer/TimerListDelegate.qml:198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset"
+msgstr "Zurücksetzen"
 
 #: qml/timer/TimerListPage.qml:27
 #, fuzzy, kde-format

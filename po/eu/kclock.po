@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-10-25 22:00+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -600,7 +600,7 @@ msgstr "Bihar"
 msgid "1 m"
 msgstr "m 1"
 
-#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:143
+#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:101
 #: qml/timer/TimerPage.qml:24
 #, kde-format
 msgid "New timer"
@@ -661,7 +661,7 @@ msgstr "minutu"
 msgid "seconds"
 msgstr "segundo"
 
-#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:125
+#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:83
 #: qml/timer/TimerPage.qml:69 qml/timer/TimerPage.qml:131
 #, kde-format
 msgid "Loop Timer"
@@ -731,35 +731,35 @@ msgctxt "@action:button"
 msgid "Done"
 msgstr "Eginda"
 
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pause"
-msgstr "Etenaldia"
-
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Start"
-msgstr "Abiatu"
-
-#: qml/timer/TimerListDelegate.qml:174
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Reset"
-msgstr "Berrezarri"
-
-#: qml/timer/TimerListDelegate.qml:184
+#: qml/timer/TimerListDelegate.qml:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit"
 msgstr "Editatu"
 
-#: qml/timer/TimerListDelegate.qml:195
+#: qml/timer/TimerListDelegate.qml:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete"
 msgstr "Ezabatu"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause"
+msgstr "Etenaldia"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start"
+msgstr "Abiatu"
+
+#: qml/timer/TimerListDelegate.qml:198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset"
+msgstr "Berrezarri"
 
 #: qml/timer/TimerListPage.qml:27
 #, kde-format

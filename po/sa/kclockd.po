@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -150,34 +150,34 @@ msgctxt "@action Enable Alarm"
 msgid "Enable"
 msgstr ""
 
-#: main.cpp:32
+#: main.cpp:33
 #, fuzzy, kde-format
 #| msgid "Don't use PowerDevil for alarms if it is available"
 msgid "Don’t use PowerDevil for alarms if it is available"
 msgstr "यदि उपलब्धं भवति तर्हि अलार्मस्य कृते PowerDevil इत्यस्य उपयोगं न कुर्वन्तु"
 
-#: main.cpp:48
+#: main.cpp:49
 #, fuzzy, kde-format
 #| msgid "© 2020-2022 KDE Community"
 msgid "© 2020–2026 KDE Community"
 msgstr "© 2020-2022 केडीई समुदाय"
 
-#: main.cpp:49
+#: main.cpp:50
 #, kde-format
 msgid "Devin Lin"
 msgstr "डेविन् लिन्"
 
-#: main.cpp:50
+#: main.cpp:51
 #, kde-format
 msgid "Han Young"
 msgstr "हान यंग"
 
-#: main.cpp:51
+#: main.cpp:52
 #, kde-format
 msgid "Kai Uwe Broulik"
 msgstr ""
 
-#: main.cpp:51
+#: main.cpp:52
 #, kde-format
 msgctxt "Author"
 msgid "Desktop Integration"

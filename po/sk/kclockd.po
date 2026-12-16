@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclockd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2022-09-21 19:05+0200\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -142,32 +142,32 @@ msgctxt "@action Enable Alarm"
 msgid "Enable"
 msgstr "Povoliť"
 
-#: main.cpp:32
+#: main.cpp:33
 #, kde-format
 msgid "Don’t use PowerDevil for alarms if it is available"
 msgstr "Nepoužívať PowerDevil na budíky, ak je k dispozícii"
 
-#: main.cpp:48
+#: main.cpp:49
 #, kde-format
 msgid "© 2020–2026 KDE Community"
 msgstr "© 2020–2026 Komunita KDE"
 
-#: main.cpp:49
+#: main.cpp:50
 #, kde-format
 msgid "Devin Lin"
 msgstr "Devin Lin"
 
-#: main.cpp:50
+#: main.cpp:51
 #, kde-format
 msgid "Han Young"
 msgstr "Han Young"
 
-#: main.cpp:51
+#: main.cpp:52
 #, kde-format
 msgid "Kai Uwe Broulik"
 msgstr "Kai Uwe Broulik"
 
-#: main.cpp:51
+#: main.cpp:52
 #, kde-format
 msgctxt "Author"
 msgid "Desktop Integration"

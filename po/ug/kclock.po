@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -590,7 +590,7 @@ msgstr "ئەتە"
 msgid "1 m"
 msgstr ""
 
-#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:143
+#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:101
 #: qml/timer/TimerPage.qml:24
 #, kde-format
 msgid "New timer"
@@ -651,7 +651,7 @@ msgstr "مىنۇت"
 msgid "seconds"
 msgstr "سېكۇنت"
 
-#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:125
+#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:83
 #: qml/timer/TimerPage.qml:69 qml/timer/TimerPage.qml:131
 #, kde-format
 msgid "Loop Timer"
@@ -721,35 +721,35 @@ msgctxt "@action:button"
 msgid "Done"
 msgstr "تامام"
 
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pause"
-msgstr "ۋاقىتلىق توختا"
-
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Start"
-msgstr "باشلا"
-
-#: qml/timer/TimerListDelegate.qml:174
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Reset"
-msgstr "ئەسلىگە قايتۇر"
-
-#: qml/timer/TimerListDelegate.qml:184
+#: qml/timer/TimerListDelegate.qml:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit"
 msgstr "تەھرىر"
 
-#: qml/timer/TimerListDelegate.qml:195
+#: qml/timer/TimerListDelegate.qml:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete"
 msgstr "ئۆچۈر"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause"
+msgstr "ۋاقىتلىق توختا"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start"
+msgstr "باشلا"
+
+#: qml/timer/TimerListDelegate.qml:198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset"
+msgstr "ئەسلىگە قايتۇر"
 
 #: qml/timer/TimerListPage.qml:27
 #, fuzzy, kde-format

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-16 01:07+0000\n"
 "PO-Revision-Date: 2026-11-03 19:48+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -592,7 +592,7 @@ msgstr "明天"
 msgid "1 m"
 msgstr "1 分"
 
-#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:143
+#: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:101
 #: qml/timer/TimerPage.qml:24
 #, kde-format
 msgid "New timer"
@@ -653,7 +653,7 @@ msgstr "分"
 msgid "seconds"
 msgstr "秒"
 
-#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:125
+#: qml/timer/TimerForm.qml:114 qml/timer/TimerListDelegate.qml:83
 #: qml/timer/TimerPage.qml:69 qml/timer/TimerPage.qml:131
 #, kde-format
 msgid "Loop Timer"
@@ -723,35 +723,35 @@ msgctxt "@action:button"
 msgid "Done"
 msgstr "完成"
 
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Pause"
-msgstr "暫停"
-
-#: qml/timer/TimerListDelegate.qml:164
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Start"
-msgstr "開始"
-
-#: qml/timer/TimerListDelegate.qml:174
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Reset"
-msgstr "重設"
-
-#: qml/timer/TimerListDelegate.qml:184
+#: qml/timer/TimerListDelegate.qml:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit"
 msgstr "編輯"
 
-#: qml/timer/TimerListDelegate.qml:195
+#: qml/timer/TimerListDelegate.qml:132
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Delete"
 msgstr "刪除"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause"
+msgstr "暫停"
+
+#: qml/timer/TimerListDelegate.qml:189
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start"
+msgstr "開始"
+
+#: qml/timer/TimerListDelegate.qml:198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset"
+msgstr "重設"
 
 #: qml/timer/TimerListPage.qml:27
 #, kde-format
