@@ -84,7 +84,7 @@
   <summary xml:lang="ka">ადევნეთ თვალყური დროს და დააყენეთ განგაშები</summary>
   <summary xml:lang="ko">시간을 보고 알람을 설정</summary>
   <summary xml:lang="lt">Sekti laiką ir nusistatyti žadintuvus</summary>
-  <summary xml:lang="lv">Sekojiet laikam un lieciet modinātājus</summary>
+  <summary xml:lang="lv">Sekojiet laikam un iestatiet signālus</summary>
   <summary xml:lang="nl">Tijd bijhouden en wekkers zetten</summary>
   <summary xml:lang="nn">Vis klokka og still inn alarmar</summary>
   <summary xml:lang="pl">Pilnuj czasu i ustawiaj alarmy</summary>
@@ -130,7 +130,7 @@
     <p xml:lang="ka">უნივერსალური საათის აპლიკაცია კომპიუტერისა და მობილურისთვის. Clock შეიცავს წამზომს და მსოფლიო საათს და საშუალებას გაძლევთ, ერთზე მეტი განგაში და წამზომი დააყენოთ.</p>
     <p xml:lang="ko">데스크톱과 모바일용 다기능 시계 앱입니다. 초시계, 세계 시간, 다중 알람과 타이머 설정 기능이 있습니다.</p>
     <p xml:lang="lt">Universali laikrodžio programa, skirta kompiuteriams ir mobiliesiems įrenginiams. Laikrodis leidžia nustatyti daug žadintuvų bei laikmačių, be to, jame yra chronometras ir pasaulio laikrodžiai.</p>
-    <p xml:lang="lv">Universāla pulksteņa lietotne datoram un viedierīcēm. Pulkstenis satur hronometru un pasaules pulksteni, kā arī ļauj uzlikt dažādus modinātājus un taimerus.</p>
+    <p xml:lang="lv">Universāla pulksteņa lietotne datoram un mobilajām ierīcēm. „Pulkstenis“ ietver hronometru un pasaules pulksteni, kā arī ļauj iestatīt vairākus signālus un taimerus.</p>
     <p xml:lang="nl">Een universele kloktoepassing voor bureaublad en mobiel. Kclock omvat een stopwatch en een wereldklok en biedt u het zetten meerdere wekkers en timers.</p>
     <p xml:lang="nn">Eit universelt klokkeprogram for skrivebord og mobil. Inneheld stoppeklokke og verdsklokke, og lèt deg stilla inn fleire alarmar og nedteljarar.</p>
     <p xml:lang="pl">Wszechstronny zegar na urządzenia przenośne i biurkowe. Zegar zawiera stoper oraz zegar światowy. Umożliwia ustawienie wielu alarmów i minutników.</p>
@@ -173,7 +173,7 @@
     <p xml:lang="ka">ის განგაშის, ტაიმერის, წამზომის და დროის სარტყლის ფუნქციებს მოიცავს. მაღვიძარას და ტაიმერებს შეუძლიათ გააღვიძონ მოწყობილობა, თუ Plasma გაშვებულია.</p>
     <p xml:lang="ko">알람, 타이머, 초시계, 시간대 기능을 지원합니다. Plasma를 사용 중일 때 장치를 절전 모드에서 알람이나 타이머로 깨울 수도 있습니다.</p>
     <p xml:lang="lt">Ją sudaro žadintuvo, laikmačio, chronometro ir laiko juostų funkcionalumai. Plasma aplinkoje žadintuvai ir laikmačiai turi galimybę pažadinti sistemą iš pristabdymo būsenos.</p>
-    <p xml:lang="lv">Programmai ir signāla, taimera, hronometra un laika zonu funkcijas. Signāli un taimeri ļauj ierīci ar„Plasma“ pamodināt pēc iesnaudināšanas.</p>
+    <p xml:lang="lv">Tajā ir signāla, taimera, hronometra un laika joslu funkcijas. „Plasma“ vidē signāli un taimeri var pamodināt ierīci no iemidzināšanas.</p>
     <p xml:lang="nl">Het bevat de functionaliteiten wekker, timer, stopwatch en tijdzone. Wekkers kunnen het apparaat uit status onderbroken laten ontwaken bij gebruik van Plasma.</p>
     <p xml:lang="nn">Programmet inneheld alarmklokke, nedteljing, stoppeklokke og støtte for ulike tidssonar. Alarmar og nedteljing kan òg vekkja maskina frå kvilemodus på Plasma.</p>
     <p xml:lang="pa">ਇਸ ਵਿੱਚ ਅਲਾਰਮ, ਟਾਈਮਰ, ਸਟਾਪ-ਵਾਚ ਅਤੇ ਸਮਾਂ-ਖੇਤਰ ਦੀਆਂ ਸਹੂਲਤਾਂ ਹਨ। ਪਲਾਜ਼ਮਾ ਉੱਤੇ ਅਲਾਰਮ ਤੇ ਟਾਈਮਰ ਸਸਪੈਂਡ ਤੋਂ ਡਿਵਾਈਸ ਨੂੰ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹਨ।</p>
@@ -231,7 +231,7 @@
       <caption xml:lang="ka">მობილური ხედი</caption>
       <caption xml:lang="ko">모바일 보기</caption>
       <caption xml:lang="lt">Mobilusis rodinys</caption>
-      <caption xml:lang="lv">Viedtālruņa skats</caption>
+      <caption xml:lang="lv">Mobilais skats</caption>
       <caption xml:lang="nl">Beeld op mobiel</caption>
       <caption xml:lang="nn">Mobilvising</caption>
       <caption xml:lang="pa">ਮੋਬਾਈਲ ਝਲਕ</caption>
@@ -584,6 +584,7 @@
         <p xml:lang="ka">ახალი ფუნქციები და შეცდომების გასწორება ამ ვერსიაში:</p>
         <p xml:lang="ko">이 릴리스에 추가된 새 기능과 버그 수정:</p>
         <p xml:lang="lt">Naujos ypatybės ir klaidų ištaisymai šioje laidoje:</p>
+        <p xml:lang="lv">Jaunas iespējas un kļūdu labojumi šajā laidienā:</p>
         <p xml:lang="nl">Nieuwe functies en reparaties van bugs in deze uitgave:</p>
         <p xml:lang="nn">Nye funksjonar og retta feil i denne utgåva:</p>
         <p xml:lang="pt-BR">Novas funcionalidades e correções de bugs nesta versão:</p>
@@ -617,6 +618,7 @@
           <li xml:lang="ka">გასწორდა ტაიმერისთვის ერთი წუთის დამატების ღილაკი.</li>
           <li xml:lang="ko">타이머에 1분 추가 단추 동작을 수정했습니다.</li>
           <li xml:lang="lt">Ištaisytas laikmačio vienos minutės pridėjimo mygtukas.</li>
+          <li xml:lang="lv">Izlabota taimera viena minūtes pievienošanas poga.</li>
           <li xml:lang="nl">Gerepareerde timer, voeg één minuut toe met de knop.</li>
           <li xml:lang="nn">Retta «+ 1 minutt»-knappen i nedteljingar</li>
           <li xml:lang="pt-BR">Corrigido botão para adicionar um minuto ao temporizador</li>
@@ -649,6 +651,7 @@
           <li xml:lang="ka">გადართვა ჩანართებზე ბაზირებულ გვერდით პანელზე (ქვედა ნავიგაციის პანელის მსგავსად).</li>
           <li xml:lang="ko">탭 표시줄 기반 사이드바로 전환했습니다(아래쪽 탐색 표시줄과 유사한 형태).</li>
           <li xml:lang="lt">Perjungta į kortelių juosta pagrįstą šoninę juostą (panašią į apatinę naršymo juostą).</li>
+          <li xml:lang="lv">Pāriets uz sānu joslu ar ciļņu joslu (līdzīgi apakšējai navigācijas joslai).</li>
           <li xml:lang="nl">Overgeschakeld naar een zijbalk op basis van tabbladen (vergelijkbaar met de onderste navigatiebalk).</li>
           <li xml:lang="nn">Bytt til fane-basert sidestolpe (liknar som botn-navigeringsfelt)</li>
           <li xml:lang="pt-BR">Alteração para uma barra lateral baseada em abas (semelhante à barra de navegação inferior).</li>
@@ -698,6 +701,7 @@
           <li xml:lang="ka">ფონური დემონის მხარდაჭერა flatpak-ის გამოყენებისას</li>
           <li xml:lang="ko">Flatpak을 사용할 때 배경 데몬 지원</li>
           <li xml:lang="lt">Foninės tarnybos palaikymas, kai naudojamas Flatpak</li>
+          <li xml:lang="lv">Fona dēmona atbalsts, izmantojot flatpak</li>
           <li xml:lang="nl">Ondersteuning voor achtergronddaemons bij gebruik van Flatpak</li>
           <li xml:lang="nn">Støtte for bakgrunnsteneste ved bruk av Flatpak-pakke</li>
           <li xml:lang="pt-BR">Suporte para daemon em segundo plano ao usar o Flatpak</li>
@@ -731,6 +735,7 @@
           <li xml:lang="ka">გასწორდა ზედმეტი ჟურნალის ჩანაწერების გენერაცია არა-Plasma სისტემებზე</li>
           <li xml:lang="ko">비 Plasma 시스템에서의 과도한 로그 생성 문제 수정</li>
           <li xml:lang="lt">Ištaisytas perteklinis žurnalo generavimas ne Plasma sistemose</li>
+          <li xml:lang="lv">Izlabota pārmērīga žurnālu ģenerēšana sistēmās bez „Plasma“</li>
           <li xml:lang="nl">Los het probleem op met overmatige generatie van een log op niet-Plasma-systemen.</li>
           <li xml:lang="nn">Fiksa unødvendig mykje logg-generering på system som ikkje er Plasma</li>
           <li xml:lang="pt-BR">Correção de geração excessiva de logs em sistemas que não sejam Plasma</li>
@@ -770,6 +775,7 @@
           <li xml:lang="ka">გასწორდა მხტუნარა შეტყობინება 'საათის დემონი აღმოჩენილი არაა'</li>
           <li xml:lang="ko">"시계 데몬을 찾을 수 없음" 팝업 메시지 수정</li>
           <li xml:lang="lt">Ištaisytas iškylantysis „Nerasta laikrodžio tarnyba“ pranešimas</li>
+          <li xml:lang="lv">Izlabots uznirstošais ziņojums „Pulksteņa dēmons netika atrasts“</li>
           <li xml:lang="nl">Los het pop-upbericht "Klokdaemon niet gevonden" op</li>
           <li xml:lang="nn">Fiksa «Fann ikkje klokketenesta»-feilmelding</li>
           <li xml:lang="pt-BR">Correção da mensagem pop-up "Daemon do relógio não encontrado"</li>
@@ -803,6 +809,7 @@
           <li xml:lang="ka">მომხმარებლის ინტერფეისის გაუმჯობესება და შეცდომების გამოსწორება</li>
           <li xml:lang="ko">다양한 버그 수정과 사용자 인터페이스 개선</li>
           <li xml:lang="lt">Įvairūs klaidų ištaisymai ir naudotojo sąsajos patobulinimai</li>
+          <li xml:lang="lv">Dažādi kļūdu labojumi un lietotāja saskarnes uzlabojumi</li>
           <li xml:lang="nl">Diverse reparaties van fouten en verbeteringen aan de gebruikersinterface</li>
           <li xml:lang="nn">Ymse feilfiksar og forbetringar i brukarflata</li>
           <li xml:lang="pt-BR">Diversas correções de bugs e melhorias na interface do usuário</li>
@@ -835,6 +842,7 @@
           <li xml:lang="ka">დაემატა ხმის არჩევის კომპონენტი განგაშის ხმების ჩამოსათვლელად</li>
           <li xml:lang="ko">알람 소리를 표시하는 소리 선택기 구성 요소 추가</li>
           <li xml:lang="lt">Pridėtas garsų parinkiklio komponentas, skirtas išvardyti žadintuvo garsus</li>
+          <li xml:lang="lv">Pievienots skaņas atlasītāja komponents signālu skaņu uzskaitīšanai</li>
           <li xml:lang="nl">Voeg een component voor het selecteren van geluiden toe om alarmgeluiden weer te geven</li>
           <li xml:lang="nn">Lagt til lydveljar-komponent i lista over alarmlydar</li>
           <li xml:lang="pt-BR">Adicionado um componente de seleção de som para listar sons de alarme</li>
@@ -868,6 +876,7 @@
           <li xml:lang="ka">გადადების დაწყება, მხოლოდ, ღილაკზე დაჭერის შემდეგ</li>
           <li xml:lang="ko">단추를 눌렀을 때에만 지연 시작</li>
           <li xml:lang="lt">Snaudimas pradedamas tik paspaudžius mygtuką</li>
+          <li xml:lang="lv">Atlikšana sākas tikai pēc pogas nospiešanas</li>
           <li xml:lang="nl">Alleen sluimeren starten nadat er op de knop is gedrukt</li>
           <li xml:lang="nn">Start slumring berre etter knapp vert trykt på</li>
           <li xml:lang="pt-BR">A função soneca só inicia após o botão ser pressionado</li>
@@ -900,6 +909,7 @@
           <li xml:lang="ka">გასწორდა განგაშების პრობლემა PinePhone-ზე</li>
           <li xml:lang="ko">PinePhone에서 알람이 작동하지 않는 문제 수정</li>
           <li xml:lang="lt">Ištaisyti PinePhone telefonuose neveikiantys žadintuvai</li>
+          <li xml:lang="lv">Izlabota signālu nedarbošanās „PinePhone“</li>
           <li xml:lang="nl">Alarmen repareren die niet werken op PinePhone</li>
           <li xml:lang="nn">Retta at alarmar ikkje fungerer på PinePhone</li>
           <li xml:lang="pt-BR">Correção de alarmes que não funcionam no PinePhone</li>
@@ -938,6 +948,7 @@
         <p xml:lang="ka">ცვლილებები:</p>
         <p xml:lang="ko">변경 사항:</p>
         <p xml:lang="lt">Pakeitimai:</p>
+        <p xml:lang="lv">Izmaiņas:</p>
         <p xml:lang="nl">Wijzigingen:</p>
         <p xml:lang="nn">Endringar:</p>
         <p xml:lang="pt-BR">Alterações:</p>
@@ -972,6 +983,7 @@
           <li xml:lang="ka">ახლა მობილურისთვის გამოიყენება Kirigami-ის ქვედა ნავიგაციის კომპონენტი</li>
           <li xml:lang="ko">Kirigami의 아래쪽 탐색 표시줄을 모바일 환경에서도 사용함</li>
           <li xml:lang="lt">Dabar mobiliuosiuose įrenginiuose yra naudojamas Kirigami apatinės naršymo juostos komponentas</li>
+          <li xml:lang="lv">Mobilajā versijā tagad tiek izmantots „Kirigami“ apakšējās navigācijas joslas komponents</li>
           <li xml:lang="nl">De component voor de onderste navigatiebalk van Kirigami wordt nu ook voor mobiele apparaten gebruikt</li>
           <li xml:lang="nn">Botn-navigeringsfeltet til Kirigami vert no brukt i mobilmodus</li>
           <li xml:lang="pt-BR">O componente de barra de navegação inferior do Kirigami agora é usado na versão mobile</li>
@@ -1004,6 +1016,7 @@
           <li xml:lang="ka">სამუშაო მაგიდაზე ახლა Plasma-ის სტილის გვერდითი პანელი გამოიყენება</li>
           <li xml:lang="ko">데스크톱에서 Plasma 스타일 사이드바를 사용함</li>
           <li xml:lang="lt">Dabar, darbalaukio aplinkoje yra naudojama Plasma stiliaus šoninė juosta</li>
+          <li xml:lang="lv">Darbvirsmā tagad tiek izmantota „Plasma“ stila sānu josla</li>
           <li xml:lang="nl">Op het bureaublad wordt nu een zijbalk in Plasma-stijl gebruikt</li>
           <li xml:lang="nn">Sidestolpe i Plasma-stil vert no brukt i skrivebordsmodus</li>
           <li xml:lang="pt-BR">Agora, no desktop, é utilizada uma barra lateral no estilo Plasma</li>
@@ -1036,6 +1049,7 @@
           <li xml:lang="ka">ხატულს სისტემურ საათთან ახლა, მხოლოდ, ნაჩვენებია, თუ განგაშები რიგშია</li>
           <li xml:lang="ko">대기 중인 알람이 있을 때에만 시스템 트레이 항목 표시</li>
           <li xml:lang="lt">Dabar, sistemos dėklo elementas rodomas tik tada, kai yra laukiančių žadintuvų</li>
+          <li xml:lang="lv">Sistēmas ikonu joslas vienums tagad tiek rādīts tikai tad, kad ir gaidāmi signāli</li>
           <li xml:lang="nl">Het item in het systeemvak wordt nu alleen nog weergegeven wanneer er alarmen in behandeling zijn</li>
           <li xml:lang="nn">Ikonet i systemtrauet er no berre synleg dersom det finst ventande alarmar</li>
           <li xml:lang="pt-BR">O item da bandeja do sistema agora só é exibido quando há alarmes pendentes</li>
@@ -1068,6 +1082,7 @@
           <li xml:lang="ka">დემონი ავტომატურად გაჩერდება, თუ განგაშები და ტაიმერები რიგში არაა</li>
           <li xml:lang="ko">대기 중인 알람과 타이머가 없을 때 자동으로 데몬 정지</li>
           <li xml:lang="lt">Tarnyba automatiškai sustabdoma, jei nėra laukiančių žadintuvų ar laikmačių</li>
+          <li xml:lang="lv">Dēmons automātiski apstājas, ja nav gaidāmu signālu un taimeru</li>
           <li xml:lang="nl">De daemon stopt automatisch als er geen alarmen of timers meer actief zijn</li>
           <li xml:lang="nn">Bakgrunnstenesta vert automatisk stoppa viss det ikkje finst nokon alarmar eller nedteljingar</li>
           <li xml:lang="pt-BR">O serviço para automaticamente se não houver alarmes ou temporizadores pendentes</li>
@@ -1100,6 +1115,7 @@
           <li xml:lang="ka">ქმედებების პანელები ახლა გამოიყენება ტაიმერისა და განგაშის ფორმების გვერდზე</li>
           <li xml:lang="ko">타이머와 알람 폼 페이지에서 동작 표시줄을 사용함</li>
           <li xml:lang="lt">Dabar, laikmačio ir žadintuvų formos puslapyje yra naudojamos veiksmo juostos</li>
+          <li xml:lang="lv">Taimera un signālu formu lapā tagad tiek izmantotas darbību joslas</li>
           <li xml:lang="nl">Actiebalken worden nu gebruikt op de formulierenpagina voor timers en alarmen</li>
           <li xml:lang="nn">Handlingsfelt vert no brukte på nedteljings- og alarmsidene</li>
           <li xml:lang="pt-BR">Agora, as barras de ação são usadas nas páginas de formulários de temporizador e alarmes</li>
@@ -1132,6 +1148,7 @@
           <li xml:lang="ka">მორგების ღილაკი გადატანილია ზედა ქმედებების პანელზე</li>
           <li xml:lang="ko">설정 단추를 위쪽 동작 표시줄로 이동함</li>
           <li xml:lang="lt">Nuostatų mygtukas perkeltas į viršutinę veiksmų juostą</li>
+          <li xml:lang="lv">Iestatījumu poga pārvietota uz augšējo darbību joslu</li>
           <li xml:lang="nl">De instellingenknop is verplaatst naar de bovenste actiebalk</li>
           <li xml:lang="nn">Innstillingsknappen er flytta til handlingslinja øvst i programmet</li>
           <li xml:lang="pt-BR">O botão de configurações foi movido para a barra de ações superior</li>
@@ -1174,6 +1191,7 @@
         <p xml:lang="ka">ცვლილებები:</p>
         <p xml:lang="ko">변경 사항:</p>
         <p xml:lang="lt">Pakeitimai:</p>
+        <p xml:lang="lv">Izmaiņas:</p>
         <p xml:lang="nl">Wijzigingen:</p>
         <p xml:lang="nn">Endringar:</p>
         <p xml:lang="pt-BR">Alterações:</p>
@@ -1208,6 +1226,7 @@
           <li xml:lang="ka">PowerDevil-ის ლოდინი DBus-ზე, ასე რომ, გაღვიძება ყოველთვის მუშაობს, თუ PowerDevil აღმოჩენილია</li>
           <li xml:lang="ko">DBus에서 PowerDevil의 존재를 감지하여 PowerDevil이 있을 때에 절전 모드에서 깨어나기를 지원함</li>
           <li xml:lang="lt">Stebima, ar DBus yra PowerDevil, kad prikėlimas iš pristabdymo visada veiktų, jei yra randamas PowerDevil</li>
+          <li xml:lang="lv">DBus tiek uzraudzīts attiecībā uz „PowerDevil“, lai pamodināšana no iemidzināšanas vienmēr darbotos, ja „PowerDevil“ ir atrasts</li>
           <li xml:lang="nl">Houd DBus in de gaten voor PowerDevil, zodat het ontwaken uit de slaapstand altijd werkt als PowerDevil wordt gevonden</li>
           <li xml:lang="nn">Overvakings-DBus for PowerDevil, slik at oppvakning frå kvilemodus alltid fungerer om PowerDevil er installert</li>
           <li xml:lang="pt-BR">Monitora o DBus em busca de PowerDevil, para que a ativação a partir da suspensão sempre funcione se PowerDevil for encontrado</li>
@@ -1240,6 +1259,7 @@
           <li xml:lang="ka">მუდმივი დიალოგის სტილის გამოყენება მორგების გვერდზე</li>
           <li xml:lang="ko">설정 페이지에서 일관성 있는 대화 상자 스타일 사용</li>
           <li xml:lang="lt">Nuostatų puslapyje naudojamas atitinkamas dialogo stilius</li>
+          <li xml:lang="lv">Iestatījumu lapā tiek izmantots vienots dialoglodziņu stils</li>
           <li xml:lang="nl">Gebruik een consistente dialoogstijl op de instellingenpagina</li>
           <li xml:lang="nn">Brukar konsistent dialogstil på innstillingssida</li>
           <li xml:lang="pt-BR">Uso de um estilo de diálogo consistente na página de configurações</li>
@@ -1272,6 +1292,7 @@
           <li xml:lang="ka">განგაშის ჩასწორების შემდეგ, ახლა, განგაში ავტომატურად გააქტიურდება</li>
           <li xml:lang="ko">알람을 편집한 후 알람을 자동으로 활성화</li>
           <li xml:lang="lt">Dabar, po žadintuvo taisymo, žadintuvas automatiškai aktyvuojamas</li>
+          <li xml:lang="lv">Pēc signāla rediģēšanas tas tagad tiek automātiski aktivizēts</li>
           <li xml:lang="nl">Na het bewerken van een alarm wordt het alarm nu automatisch geactiveerd</li>
           <li xml:lang="nn">Etter alarmredigering vert alarmen automatisk slått på</li>
           <li xml:lang="pt-BR">Após editar um alarme, ele agora é ativado automaticamente</li>
@@ -1311,6 +1332,7 @@
         <p xml:lang="ka">ახალი ფუნქციები და შეცდომების გასწორებები:</p>
         <p xml:lang="ko">새 기능과 버그 수정:</p>
         <p xml:lang="lt">Naujos ypatybės ir klaidų ištaisymai:</p>
+        <p xml:lang="lv">Jaunas iespējas un kļūdu labojumi:</p>
         <p xml:lang="nl">Nieuwe functies en reparaties van bugs:</p>
         <p xml:lang="nn">Nye funksjonar og feilrettingar:</p>
         <p xml:lang="pt-BR">Novas funcionalidades e correções de bugs:</p>
@@ -1344,6 +1366,7 @@
           <li xml:lang="ka">დაემატა ტაიმერის პრესეტების დაყენების შესაძლებლობა</li>
           <li xml:lang="ko">타이머 사전 설정 추가</li>
           <li xml:lang="lt">Pridėta galimybė nustatyti išankstines laikmačio parinktis</li>
+          <li xml:lang="lv">Pievienota iespēja iestatīt taimera sagataves</li>
           <li xml:lang="nl">De mogelijkheid om voorinstellingen van de timer in te stellen is toegevoegd</li>
           <li xml:lang="nn">Gjort det mogleg å bruka førehandsinnstillingar for nedteljingar</li>
           <li xml:lang="pt-BR">Adicionada a capacidade de definir predefinições de temporizador</li>
@@ -1376,6 +1399,7 @@
           <li xml:lang="ka">დაემატა ტაიმერის ხანგრძლივობის ერთი წუთით გაზრდის საშუალება, როცა ტაიმერი გაშვებულია</li>
           <li xml:lang="ko">타이머가 실행 중일 때 1분 더 연장하는 기능 추가</li>
           <li xml:lang="lt">Pridėta galimybė didinti laikmačio trukmę po 1 minutę, kol laikmatis veikia</li>
+          <li xml:lang="lv">Pievienota iespēja palielināt taimera ilgumu par 1 min, kamēr taimeris darbojas</li>
           <li xml:lang="nl">De mogelijkheid is toegevoegd om de timerduur met 1 minuut te verlengen terwijl de timer loopt</li>
           <li xml:lang="nn">Gjort det mogleg å auka nedteljinga med eitt minutt når ho er i gang</li>
           <li xml:lang="pt-BR">Adicionada a capacidade de aumentar a duração do temporizador em 1 minuto enquanto ele estiver em execução</li>
@@ -1408,6 +1432,7 @@
           <li xml:lang="ka">გასწორდა ერთზე მეტი განგაშისა და შეტყობინების ხმის ერთდროული დაკვრა ერთი განგაშისთვის</li>
           <li xml:lang="ko">한 알람에서 여러 소리와 알람이 재생될 때의 문제점 수정</li>
           <li xml:lang="lt">Ištaisyta klaida, kai vienam žadintuvui skambėjo daug žadintuvo garsų ir buvo rodoma daug pranešimų</li>
+          <li xml:lang="lv">Izlabota vairāku signāla skaņu un paziņojumu atskaņošana vienam signālam</li>
           <li xml:lang="nl">Er is een probleem opgelost waarbij meerdere alarmgeluiden en meldingen voor één alarm werden afgespeeld</li>
           <li xml:lang="nn">Retta problem med at fleire alarmlydar og varslingar vart spelte av for éin og same alarm</li>
           <li xml:lang="pt-BR">Corrigido o problema de reprodução simultânea de múltiplos sons de alarme e notificações para um mesmo alarme</li>
@@ -1440,6 +1465,7 @@
           <li xml:lang="ka">გასწორდა შეცდომები, რომლებიც აპლიკაციას Flatpak-ში მუშაობის საშუალებას არ აძლევდა</li>
           <li xml:lang="ko">Flatpak으로 앱을 설치했을 때 작동하지 않는 오류 수정</li>
           <li xml:lang="lt">Ištaisytos klaidos, kurios neleido programai veikti Flatpak aplinkoje</li>
+          <li xml:lang="lv">Izlabotas kļūdas, kas neļāva lietotnei darboties „Flatpak“ vidē</li>
           <li xml:lang="nl">Fouten verholpen die ervoor zorgden dat de toepassing niet werkte in een Flatpak</li>
           <li xml:lang="nn">Retta feil som gjorde at programmet ikkje fungerte i ein Flatpak-pakke</li>
           <li xml:lang="pt-BR">Corrigidos erros que impediam o funcionamento do aplicativo em um Flatpak</li>
