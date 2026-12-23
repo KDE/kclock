@@ -1,0 +1,58 @@
+# Latvian translation for kclock.
+# This file is distributed under the same license as the kclock package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.kclock_1x2\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 07:19+0000\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: package/contents/config/config.qml:11
+#, kde-format
+msgid "General"
+msgstr "Vispārīgi"
+
+#: package/contents/ui/configGeneral.qml:21
+#, kde-format
+msgid "Use 12 hour time"
+msgstr "Lietot 12 stundu laiku"
+
+#: package/contents/ui/configGeneral.qml:25
+#, kde-format
+msgid "Show date"
+msgstr "Rādīt datumu"
+
+#: package/contents/ui/configGeneral.qml:29
+#, kde-format
+msgid "Show alarms"
+msgstr "Rādīt signālus"
+
+#: package/contents/ui/configGeneral.qml:33
+#, kde-format
+msgid "Text alignment:"
+msgstr "Teksta līdzinājums:"
+
+#: package/contents/ui/configGeneral.qml:37
+#, kde-format
+msgid "Left"
+msgstr "Pa kreisi"
+
+#: package/contents/ui/configGeneral.qml:41
+#, kde-format
+msgid "Center"
+msgstr "Centrā"
+
+#: package/contents/ui/configGeneral.qml:45
+#, kde-format
+msgid "Right"
+msgstr "Pa labi"

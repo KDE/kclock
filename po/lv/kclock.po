@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kclock package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:07+0000\n"
-"PO-Revision-Date: 2025-08-19 15:11+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -36,10 +37,9 @@ msgstr ""
 "pasaules pulksteņus"
 
 #: main.cpp:47
-#, fuzzy, kde-format
-#| msgid "© 2020-2024 KDE Community"
+#, kde-format
 msgid "© 2020–2026 KDE Community"
-msgstr "© 2020—2024 KDE kopiena"
+msgstr "© 2020–2026 KDE kopiena"
 
 #: main.cpp:49
 #, kde-format
@@ -65,12 +65,12 @@ msgstr "Darbvirsmas integrācija"
 #: main.cpp:58
 #, kde-format
 msgid "Select opened page"
-msgstr "Izvēlēties atvērto lapu"
+msgstr "Atlasīt atvērto lapu"
 
 #: main.cpp:60
 #, kde-format
 msgid "Explicitly open a new Clock window"
-msgstr "Atvērt jaunu Pulksteņu logu"
+msgstr "Tieši atvērt jaunu „Pulkstenis“ logu"
 
 #: qml/alarm/AlarmForm.qml:84
 #, kde-format
@@ -80,13 +80,12 @@ msgstr "Dienas, kad atkārtot:"
 #: qml/alarm/AlarmForm.qml:86
 #, kde-format
 msgid "Select Days to Repeat"
-msgstr "Izvēlēties dienas, kad atkārtot"
+msgstr "Atlasīt dienas, kad atkārtot"
 
 #: qml/alarm/AlarmForm.qml:113
-#, fuzzy, kde-format
-#| msgid "Alarm Name (optional):"
+#, kde-format
 msgid "Alarm name (optional):"
-msgstr "Signāla nosaukums (neobligāts)"
+msgstr "Signāla nosaukums (neobligāts):"
 
 #: qml/alarm/AlarmForm.qml:114
 #, kde-format
@@ -94,10 +93,9 @@ msgid "Wake Up"
 msgstr "Modinātājs"
 
 #: qml/alarm/AlarmForm.qml:124
-#, fuzzy, kde-format
-#| msgid "Ring Duration:"
+#, kde-format
 msgid "Ring duration:"
-msgstr "Signāla ilgums:"
+msgstr "Zvanīšanas ilgums:"
 
 #: qml/alarm/AlarmForm.qml:125 qml/alarm/AlarmForm.qml:128
 #, kde-format
@@ -115,7 +113,7 @@ msgstr[2] "%1 minūšu"
 #: qml/alarm/AlarmForm.qml:126
 #, kde-format
 msgid "Select Ring Duration"
-msgstr "Izvēlēties signāla ilgumu"
+msgstr "Atlasīt zvanīšanas ilgumu"
 
 #: qml/alarm/AlarmForm.qml:129 qml/alarm/AlarmForm.qml:166
 #, kde-format
@@ -153,26 +151,24 @@ msgid "1 hour"
 msgstr "1 stunda"
 
 #: qml/alarm/AlarmForm.qml:162
-#, fuzzy, kde-format
-#| msgid "Ring Duration:"
+#, kde-format
 msgid "Snooze duration:"
-msgstr "Signāla ilgums:"
+msgstr "Atlikšanas ilgums:"
 
 #: qml/alarm/AlarmForm.qml:163
 #, kde-format
 msgid "Select Snooze Length"
-msgstr "Izvēlēties atlikšanas ilgumu"
+msgstr "Atlasīt atlikšanas ilgumu"
 
 #: qml/alarm/AlarmForm.qml:200
-#, fuzzy, kde-format
-#| msgid "Ring Sound:"
+#, kde-format
 msgid "Ring sound:"
-msgstr "Signāla skaņa:"
+msgstr "Zvana skaņa:"
 
 #: qml/alarm/AlarmForm.qml:206
 #, kde-format
 msgid "Default Sound"
-msgstr "Iebūvētā skaņa"
+msgstr "Noklusējuma skaņa"
 
 #: qml/alarm/AlarmFormPage.qml:25 qml/alarm/AlarmLockscreenPopup.qml:38
 #: qml/alarm/AlarmRingingPopup.qml:43
@@ -184,7 +180,7 @@ msgstr "Signāls"
 #, kde-format
 msgctxt "Edit alarm page title"
 msgid "Editing %1"
-msgstr "Rediģē %1"
+msgstr "Rediģē „%1“"
 
 #: qml/alarm/AlarmFormPage.qml:26
 #, kde-format
@@ -205,16 +201,16 @@ msgstr "Atcelt"
 #, kde-format
 msgid "Snoozed %1 minute"
 msgid_plural "Snoozed %1 minutes"
-msgstr[0] "Atlikt %1 minūti"
-msgstr[1] "Atlikt %1 minūtes"
-msgstr[2] "Atlikt %1 minūtes"
+msgstr[0] "Atlikts uz %1 minūti"
+msgstr[1] "Atlikts uz %1 minūtēm"
+msgstr[2] "Atlikts uz %1 minūtēm"
 
 #: qml/alarm/AlarmListDelegate.qml:142 qml/alarm/AlarmListPage.qml:140
 #: qml/time/TimePageDelegate.qml:68
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
-msgstr "Izdzēst"
+msgstr "Dzēst"
 
 #: qml/alarm/AlarmListPage.qml:23 qml/components/BottomToolbar.qml:118
 #: qml/components/Sidebar.qml:102
@@ -223,11 +219,10 @@ msgid "Alarms"
 msgstr "Signāli"
 
 #: qml/alarm/AlarmListPage.qml:29
-#, fuzzy, kde-format
-#| msgid "New Alarm"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "&New Alarm"
-msgstr "Jauns signāls"
+msgstr "&Jauns signāls"
 
 #: qml/alarm/AlarmListPage.qml:36 qml/time/TimePage.qml:38
 #, kde-format
@@ -247,13 +242,13 @@ msgid ""
 "The clock daemon was not found. Please start kclockd in order to have alarm "
 "functionality."
 msgstr ""
-"Pulksteņa dēmons nav atrasts. Palaidiet „kclockd“, lai iegūtu signāla "
-"funkciju."
+"Pulksteņa dēmons netika atrasts. Lai signāli darbotos, lūdzu, palaidiet "
+"kclockd."
 
 #: qml/alarm/AlarmListPage.qml:60
 #, kde-format
 msgid "Failed to load the list of alarms: %1"
-msgstr ""
+msgstr "Neizdevās ielādēt signālu sarakstu: %1"
 
 #: qml/alarm/AlarmListPage.qml:86
 #, kde-format
@@ -277,8 +272,7 @@ msgid "New Alarm"
 msgstr "Jauns signāls"
 
 #: qml/alarm/AlarmListPage.qml:135
-#, fuzzy, kde-format
-#| msgid "Edit"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit"
 msgstr "Rediģēt"
@@ -291,7 +285,7 @@ msgstr "signāls"
 #: qml/alarm/AlarmListPage.qml:150
 #, kde-format
 msgid "Deleted %1"
-msgstr "Izdzēsts %1"
+msgstr "Izdzēsts „%1“"
 
 #: qml/alarm/AlarmLockscreenPopup.qml:22 qml/alarm/AlarmRingingPopup.qml:26
 #, kde-format
@@ -299,10 +293,9 @@ msgid "Alarm is ringing"
 msgstr "Skan signāls"
 
 #: qml/alarm/AlarmLockscreenPopup.qml:38
-#, fuzzy, kde-format
-#| msgid "Select Alarm Sound"
+#, kde-format
 msgid "Alarm not found"
-msgstr "Izvēlēties signāla skaņu"
+msgstr "Signāls nav atrasts"
 
 #: qml/alarm/AlarmLockscreenPopup.qml:40 qml/alarm/AlarmRingingPopup.qml:53
 #, kde-format
@@ -339,7 +332,7 @@ msgctxt ""
 "@action:button Close pip and return to the page where the content was popped "
 "out from"
 msgid "Back to app"
-msgstr "Atgriezties programmā"
+msgstr "Atgriezties lietotnē"
 
 #: qml/components/PipHandler.qml:140
 #, kde-format
@@ -350,12 +343,12 @@ msgstr "Aizvērt"
 #: qml/components/SoundPickerPage.qml:24
 #, kde-format
 msgid "Select Alarm Sound"
-msgstr "Izvēlēties signāla skaņu"
+msgstr "Atlasīt signāla skaņu"
 
 #: qml/components/SoundPickerPage.qml:73
 #, kde-format
 msgid "Select from files…"
-msgstr "Izvēlēties no datnes…"
+msgstr "Atlasīt no datnēm…"
 
 #: qml/components/SoundPickerPage.qml:84 qml/settings/SettingsPage.qml:85
 #, kde-format
@@ -365,7 +358,7 @@ msgstr "Noklusējuma"
 #: qml/components/SoundPickerPage.qml:164
 #, kde-format
 msgid "Choose an audio"
-msgstr "Izvēlēties audio"
+msgstr "Izvēlieties skaņu"
 
 #: qml/components/SoundPickerPage.qml:172
 #, kde-format
@@ -380,23 +373,22 @@ msgstr "Visas datnes (*)"
 #: qml/components/TimePicker.qml:94
 #, kde-format
 msgid "AM"
-msgstr "no rīta"
+msgstr "AM"
 
 #: qml/components/TimePicker.qml:94
 #, kde-format
 msgid "PM"
-msgstr "vakarā"
+msgstr "PM"
 
 #: qml/settings/SettingsPage.qml:40
-#, fuzzy, kde-format
-#| msgid "Time Format"
+#, kde-format
 msgid "Time format"
 msgstr "Laika formāts"
 
 #: qml/settings/SettingsPage.qml:42
 #, kde-format
 msgid "Use System Default"
-msgstr "Lietot sistēmas noklusēto"
+msgstr "Izmantot sistēmas noklusējumu"
 
 #: qml/settings/SettingsPage.qml:43
 #, kde-format
@@ -411,7 +403,7 @@ msgstr "24 stundu laiks"
 #: qml/settings/SettingsPage.qml:58
 #, kde-format
 msgid "Notifications for running timers"
-msgstr "Paziņojumi palaistajiem taimeriem"
+msgstr "Paziņojumi par darbojošiem taimeriem"
 
 #: qml/settings/SettingsPage.qml:60
 #, kde-format
@@ -422,7 +414,7 @@ msgstr "Vienmēr"
 #, kde-format
 msgctxt "When the app is not running"
 msgid "When %1 is not running"
-msgstr "Kad „%1“ nav palaista"
+msgstr "Kad „%1“ nedarbojas"
 
 #: qml/settings/SettingsPage.qml:66
 #, kde-format
@@ -476,7 +468,7 @@ msgstr "Atiestatīt"
 #: qml/timer/TimerPage.qml:110
 #, kde-format
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: qml/stopwatch/StopwatchPage.qml:114
 #, kde-format
@@ -500,8 +492,8 @@ msgid ""
 "Press Space to start or pause the stopwatch. Delete or Backspace resets it. "
 "Enter adds a lap."
 msgstr ""
-"Lai sāktu vai apturētu hronometru, spiediet atstarpes taustiņu. „Delete“ un "
-"„Backspace“ taustiņš to atiestata. „Enter“ taustiņš pievieno apli"
+"Nospiediet atstarpes taustiņu, lai sāktu vai pauzētu hronometru. Delete vai "
+"Backspace to atiestata. Enter pievieno apli."
 
 #: qml/stopwatch/StopwatchPage.qml:194
 #, kde-format
@@ -516,7 +508,7 @@ msgstr "Kopā"
 #: qml/stopwatch/StopwatchPage.qml:231
 #, kde-format
 msgid "Stopwatch is in Picture-in-Picture mode."
-msgstr "Hronometrs ir attēls attēlā režīmā."
+msgstr "Hronometrs ir režīmā „attēls attēlā“."
 
 #: qml/stopwatch/StopwatchPage.qml:236 qml/timer/TimerPage.qml:169
 #, kde-format
@@ -530,7 +522,7 @@ msgstr "Atjaunot"
 #, kde-format
 msgctxt "@action:button"
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: qml/stopwatch/StopwatchPage.qml:247
 #: qml/stopwatch/StopwatchPipComponent.qml:53
@@ -568,13 +560,13 @@ msgstr "Atiestatīt"
 #: qml/time/AddLocationListView.qml:51
 #, kde-format
 msgid "No locations found"
-msgstr "Vieta nav atrasta"
+msgstr "Vietas nav atrastas"
 
 #: qml/time/AddLocationListView.qml:52
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Check spelling or try the nearest major city"
-msgstr ""
+msgstr "Pārbaudiet pareizrakstību vai mēģiniet tuvāko lielo pilsētu"
 
 #: qml/time/AddLocationPage.qml:13 qml/time/AddLocationWrapper.qml:34
 #, kde-format
@@ -605,7 +597,7 @@ msgstr "Rīt"
 #: qml/timer/PresetDurationButton.qml:22
 #, kde-format
 msgid "1 m"
-msgstr "1 min."
+msgstr "1 min"
 
 #: qml/timer/TimerComponent.qml:205 qml/timer/TimerListDelegate.qml:101
 #: qml/timer/TimerPage.qml:24
@@ -616,37 +608,37 @@ msgstr "Jauns taimeris"
 #: qml/timer/TimerComponent.qml:218
 #, kde-format
 msgid "Click to edit timer name"
-msgstr ""
+msgstr "Noklikšķiniet, lai rediģētu taimera nosaukumu"
 
 #: qml/timer/TimerForm.qml:40
 #, kde-format
 msgid "1 min"
-msgstr "1 min."
+msgstr "1 min"
 
 #: qml/timer/TimerForm.qml:41
 #, kde-format
 msgid "5 min"
-msgstr "5 min."
+msgstr "5 min"
 
 #: qml/timer/TimerForm.qml:42
 #, kde-format
 msgid "10 min"
-msgstr "10 min."
+msgstr "10 min"
 
 #: qml/timer/TimerForm.qml:43
 #, kde-format
 msgid "15 min"
-msgstr "15 min."
+msgstr "15 min"
 
 #: qml/timer/TimerForm.qml:44
 #, kde-format
 msgid "30 min"
-msgstr "30 min."
+msgstr "30 min"
 
 #: qml/timer/TimerForm.qml:45
 #, kde-format
 msgid "1 h"
-msgstr "1 st."
+msgstr "1 h"
 
 #: qml/timer/TimerForm.qml:64
 #, kde-format
@@ -672,7 +664,7 @@ msgstr "sekundes"
 #: qml/timer/TimerPage.qml:69 qml/timer/TimerPage.qml:131
 #, kde-format
 msgid "Loop Timer"
-msgstr "Apļa taimeris"
+msgstr "Cikliskais taimeris"
 
 #: qml/timer/TimerForm.qml:120
 #, kde-format
@@ -687,7 +679,7 @@ msgstr "<b>Komanda, beidzoties laikam:</b>"
 #: qml/timer/TimerForm.qml:128
 #, kde-format
 msgid "optional"
-msgstr "nav obligāta"
+msgstr "neobligāta"
 
 #: qml/timer/TimerFormDialog.qml:36
 #, kde-format
@@ -709,12 +701,12 @@ msgstr "Taimeris"
 #: qml/timer/TimerFormDialog.qml:71
 #, kde-format
 msgid "Hide Presets"
-msgstr "Noslēpt saglabātos"
+msgstr "Slēpt sagataves"
 
 #: qml/timer/TimerFormDialog.qml:71
 #, kde-format
 msgid "Show Presets"
-msgstr "Parādīt saglabātos"
+msgstr "Rādīt sagataves"
 
 #: qml/timer/TimerFormDialog.qml:76
 #, kde-format
@@ -724,7 +716,7 @@ msgstr "Pārslēgt dzēšanu"
 #: qml/timer/TimerFormDialog.qml:103
 #, kde-format
 msgid "Save As Preset"
-msgstr "Pievienot saglabātiem"
+msgstr "Saglabāt kā sagatavi"
 
 #: qml/timer/TimerFormDialog.qml:116
 #, kde-format
@@ -754,7 +746,7 @@ msgstr "Dzēst"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: qml/timer/TimerListDelegate.qml:189
 #, kde-format
@@ -769,11 +761,10 @@ msgid "Reset"
 msgstr "Atiestatīt"
 
 #: qml/timer/TimerListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "New Timer"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "&New Timer"
-msgstr "Jauns taimeris"
+msgstr "&Jauns taimeris"
 
 #: qml/timer/TimerListPage.qml:61
 #, kde-format
@@ -781,13 +772,13 @@ msgid ""
 "The clock daemon was not found. Please start kclockd in order to have timer "
 "functionality."
 msgstr ""
-"Pulksteņa dēmons nav atrasts. Palaidiet „kclockd“, lai iegūtu taimera "
-"funkciju."
+"Pulksteņa dēmons netika atrasts. Lai taimeri darbotos, lūdzu, palaidiet "
+"kclockd."
 
 #: qml/timer/TimerListPage.qml:63
 #, kde-format
 msgid "Failed to load the list of timers: %1"
-msgstr ""
+msgstr "Neizdevās ielādēt taimeru sarakstu: %1"
 
 #: qml/timer/TimerListPage.qml:102
 #, kde-format
@@ -806,32 +797,29 @@ msgid "Add timer"
 msgstr "Pievienot taimeri"
 
 #: qml/timer/TimerLockscreenPopup.qml:21
-#, fuzzy, kde-format
-#| msgid "Alarm is ringing"
+#, kde-format
 msgid "Timer is ringing"
-msgstr "Skan signāls"
+msgstr "Skan taimeris"
 
 #: qml/timer/TimerLockscreenPopup.qml:37
-#, fuzzy, kde-format
-#| msgid "Select Alarm Sound"
+#, kde-format
 msgid "Timer not found"
-msgstr "Izvēlēties signāla skaņu"
+msgstr "Taimeris nav atrasts"
 
 #: qml/timer/TimerLockscreenPopup.qml:39
-#, fuzzy, kde-format
-#| msgid "Stopwatch"
+#, kde-format
 msgid "Stop"
-msgstr "Hronometrs"
+msgstr "Apturēt"
 
 #: qml/timer/TimerLockscreenPopup.qml:40
 #, kde-format
 msgid "Repeat"
-msgstr ""
+msgstr "Atkārtot"
 
 #: qml/timer/TimerPage.qml:60 qml/timer/TimerPage.qml:122
 #, kde-format
 msgid "Delete"
-msgstr "Izdzēst"
+msgstr "Dzēst"
 
 #: qml/timer/TimerPage.qml:154
 #, kde-format
@@ -842,7 +830,7 @@ msgstr "1 minūte"
 #: qml/timer/TimerPage.qml:164
 #, kde-format
 msgid "This timer is in Picture-in-Picture mode."
-msgstr "Taimeris ir attēls attēlā režīmā."
+msgstr "Šis taimeris ir režīmā „attēls attēlā“."
 
 #: qml/timer/TimerPipComponent.qml:38
 #, kde-format
@@ -858,52 +846,52 @@ msgstr "Taimera laiks ir beidzies"
 #: qml/timer/TimerRingingPopup.qml:44
 #, kde-format
 msgid "%1 has completed."
-msgstr "„%1“ ir pabeigts."
+msgstr "„%1“ ir beidzies."
 
 #: qml/timer/TimerRingingPopup.qml:44
 #, kde-format
 msgid "The timer has completed."
-msgstr "Taimeris ir pabeigts"
+msgstr "Taimeris ir beidzies."
 
 #: savedlocationsmodel.cpp:124
 #, kde-format
 msgid "%1 hour and 30 minutes ahead"
-msgstr "%1 stundu un 30 minūšu priekšā"
+msgstr "%1 stundu un 30 minūtes uz priekšu"
 
 #: savedlocationsmodel.cpp:124
 #, kde-format
 msgid "%1 hours and 30 minutes ahead"
-msgstr "%1 stundas un 30 minūšu priekšā"
+msgstr "%1 stundas un 30 minūtes uz priekšu"
 
 #: savedlocationsmodel.cpp:126
 #, kde-format
 msgid "%1 hour ahead"
-msgstr "%1 stundu priekšā"
+msgstr "%1 stundu uz priekšu"
 
 #: savedlocationsmodel.cpp:126
 #, kde-format
 msgid "%1 hours ahead"
-msgstr "%1 stundas priekšā"
+msgstr "%1 stundas uz priekšu"
 
 #: savedlocationsmodel.cpp:131
 #, kde-format
 msgid "%1 hour and 30 minutes behind"
-msgstr "%1 stundu un 30 minūšu pēc"
+msgstr "%1 stundu un 30 minūtes atpakaļ"
 
 #: savedlocationsmodel.cpp:131
 #, kde-format
 msgid "%1 hours and 30 minutes behind"
-msgstr "%1 stundām un 30 minūšu pēc"
+msgstr "%1 stundas un 30 minūtes atpakaļ"
 
 #: savedlocationsmodel.cpp:133
 #, kde-format
 msgid "%1 hour behind"
-msgstr "%1 stundu pēc"
+msgstr "%1 stundu atpakaļ"
 
 #: savedlocationsmodel.cpp:133
 #, kde-format
 msgid "%1 hours behind"
-msgstr "%1 stundas pēc"
+msgstr "%1 stundas atpakaļ"
 
 #: savedlocationsmodel.cpp:136
 #, kde-format
@@ -929,7 +917,7 @@ msgstr[2] "%1 stundu"
 #: utilmodel.cpp:113
 #, kde-format
 msgid "Alarm will ring in under a minute"
-msgstr "Signāls atskanēs mazāk kā pēc minūtes"
+msgstr "Signāls atskanēs pēc mazāk nekā minūtes"
 
 #: utilmodel.cpp:115
 #, kde-format

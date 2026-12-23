@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:07+0000\n"
+"POT-Creation-Date: 2026-12-23 01:15+0000\n"
 "PO-Revision-Date: 2026-09-21 09:32+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -57,91 +57,91 @@ msgctxt "@info"
 msgid "Alarm: <shortcut>%1 %2</shortcut>"
 msgstr "Alarme : <shortcut>%1 %2</shortcut>"
 
-#: kclockrunner.cpp:74
+#: kclockrunner.cpp:75
 #, kde-format
 msgctxt "@action:button Add 1 minute to timer"
 msgid "+1 Minute"
 msgstr "+1 minute"
 
-#: kclockrunner.cpp:75
+#: kclockrunner.cpp:76
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset Timer"
 msgstr "Réinitialiser un chronomètre"
 
-#: kclockrunner.cpp:82
+#: kclockrunner.cpp:83
 #, kde-format
 msgctxt "Note this is a KRunner keyword"
 msgid "timer"
 msgstr "chronomètre"
 
-#: kclockrunner.cpp:99
+#: kclockrunner.cpp:100
 #, kde-format
 msgctxt "Timer running or paused (remaining time)"
 msgid "%1 (%2 Remaining)"
 msgstr "%1 (%2 restant)"
 
-#: kclockrunner.cpp:101
+#: kclockrunner.cpp:102
 #, kde-format
 msgctxt "Timer not running (timer length)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: kclockrunner.cpp:112
+#: kclockrunner.cpp:113
 #, kde-format
 msgctxt "KRunner category"
 msgid "Timer"
 msgstr "Chronomètre"
 
-#: kclockrunner.cpp:116
+#: kclockrunner.cpp:117
 #, kde-format
 msgctxt "@action"
 msgid "Pause"
 msgstr "Mettre en pause"
 
-#: kclockrunner.cpp:118
+#: kclockrunner.cpp:119
 #, kde-format
 msgctxt "@action"
 msgid "Resume"
 msgstr "Reprendre"
 
-#: kclockrunner.cpp:120
+#: kclockrunner.cpp:121
 #, kde-format
 msgctxt "@action"
 msgid "Start Timer"
 msgstr "Démarrer un chronomètre"
 
-#: kclockrunner.cpp:135
+#: kclockrunner.cpp:136
 #, kde-format
 msgctxt "Note this is a KRunner keyword"
 msgid "alarm"
 msgstr "alarme"
 
-#: kclockrunner.cpp:157
+#: kclockrunner.cpp:158
 #, kde-format
 msgctxt "Alarm name (time)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: kclockrunner.cpp:167
+#: kclockrunner.cpp:168
 #, kde-format
 msgctxt "KRunner category"
 msgid "Alarm"
 msgstr "Alarme"
 
-#: kclockrunner.cpp:171
+#: kclockrunner.cpp:172
 #, kde-format
 msgctxt "@action Dismiss Alarm"
 msgid "Dismiss"
 msgstr "Rejeter"
 
-#: kclockrunner.cpp:174
+#: kclockrunner.cpp:175
 #, kde-format
 msgctxt "Disable timer (rings in time)"
 msgid "Disable (Rings in %1)"
 msgstr "Désactiver (Sonneries dans %1)"
 
-#: kclockrunner.cpp:176
+#: kclockrunner.cpp:177
 #, kde-format
 msgctxt "@action Enable Alarm"
 msgid "Enable"
