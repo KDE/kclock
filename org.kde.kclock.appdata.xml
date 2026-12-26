@@ -173,7 +173,7 @@
     <p xml:lang="ka">ის განგაშის, ტაიმერის, წამზომის და დროის სარტყლის ფუნქციებს მოიცავს. მაღვიძარას და ტაიმერებს შეუძლიათ გააღვიძონ მოწყობილობა, თუ Plasma გაშვებულია.</p>
     <p xml:lang="ko">알람, 타이머, 초시계, 시간대 기능을 지원합니다. Plasma를 사용 중일 때 장치를 절전 모드에서 알람이나 타이머로 깨울 수도 있습니다.</p>
     <p xml:lang="lt">Ją sudaro žadintuvo, laikmačio, chronometro ir laiko juostų funkcionalumai. Plasma aplinkoje žadintuvai ir laikmačiai turi galimybę pažadinti sistemą iš pristabdymo būsenos.</p>
-    <p xml:lang="lv">Tajā ir signāla, taimera, hronometra un laika joslu funkcijas. „Plasma“ vidē signāli un taimeri var pamodināt ierīci no iemidzināšanas.</p>
+    <p xml:lang="lv">Tajā ir signāla, taimera, hronometra un laika joslu funkcijas. „Plasma“ vidē signāli un taimeri var pamodināt ierīci no iesnaudināšanas.</p>
     <p xml:lang="nl">Het bevat de functionaliteiten wekker, timer, stopwatch en tijdzone. Wekkers kunnen het apparaat uit status onderbroken laten ontwaken bij gebruik van Plasma.</p>
     <p xml:lang="nn">Programmet inneheld alarmklokke, nedteljing, stoppeklokke og støtte for ulike tidssonar. Alarmar og nedteljing kan òg vekkja maskina frå kvilemodus på Plasma.</p>
     <p xml:lang="pa">ਇਸ ਵਿੱਚ ਅਲਾਰਮ, ਟਾਈਮਰ, ਸਟਾਪ-ਵਾਚ ਅਤੇ ਸਮਾਂ-ਖੇਤਰ ਦੀਆਂ ਸਹੂਲਤਾਂ ਹਨ। ਪਲਾਜ਼ਮਾ ਉੱਤੇ ਅਲਾਰਮ ਤੇ ਟਾਈਮਰ ਸਸਪੈਂਡ ਤੋਂ ਡਿਵਾਈਸ ਨੂੰ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹਨ।</p>
@@ -1115,7 +1115,7 @@
           <li xml:lang="ka">ქმედებების პანელები ახლა გამოიყენება ტაიმერისა და განგაშის ფორმების გვერდზე</li>
           <li xml:lang="ko">타이머와 알람 폼 페이지에서 동작 표시줄을 사용함</li>
           <li xml:lang="lt">Dabar, laikmačio ir žadintuvų formos puslapyje yra naudojamos veiksmo juostos</li>
-          <li xml:lang="lv">Taimera un signālu formu lapā tagad tiek izmantotas darbību joslas</li>
+          <li xml:lang="lv">Taimera un signālu veidlapu lapā tagad tiek izmantotas darbību joslas</li>
           <li xml:lang="nl">Actiebalken worden nu gebruikt op de formulierenpagina voor timers en alarmen</li>
           <li xml:lang="nn">Handlingsfelt vert no brukte på nedteljings- og alarmsidene</li>
           <li xml:lang="pt-BR">Agora, as barras de ação são usadas nas páginas de formulários de temporizador e alarmes</li>
@@ -1226,7 +1226,7 @@
           <li xml:lang="ka">PowerDevil-ის ლოდინი DBus-ზე, ასე რომ, გაღვიძება ყოველთვის მუშაობს, თუ PowerDevil აღმოჩენილია</li>
           <li xml:lang="ko">DBus에서 PowerDevil의 존재를 감지하여 PowerDevil이 있을 때에 절전 모드에서 깨어나기를 지원함</li>
           <li xml:lang="lt">Stebima, ar DBus yra PowerDevil, kad prikėlimas iš pristabdymo visada veiktų, jei yra randamas PowerDevil</li>
-          <li xml:lang="lv">DBus tiek uzraudzīts attiecībā uz „PowerDevil“, lai pamodināšana no iemidzināšanas vienmēr darbotos, ja „PowerDevil“ ir atrasts</li>
+          <li xml:lang="lv">DBus tiek uzraudzīts attiecībā uz „PowerDevil“, lai pamodināšana no iesnaudināšanas vienmēr darbotos, ja „PowerDevil“ ir atrasts</li>
           <li xml:lang="nl">Houd DBus in de gaten voor PowerDevil, zodat het ontwaken uit de slaapstand altijd werkt als PowerDevil wordt gevonden</li>
           <li xml:lang="nn">Overvakings-DBus for PowerDevil, slik at oppvakning frå kvilemodus alltid fungerer om PowerDevil er installert</li>
           <li xml:lang="pt-BR">Monitora o DBus em busca de PowerDevil, para que a ativação a partir da suspensão sempre funcione se PowerDevil for encontrado</li>
